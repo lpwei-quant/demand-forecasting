@@ -1,0 +1,88 @@
+{
+  "source_rows": 17379,
+  "grid_hours": 17544,
+  "missing_hours": 165,
+  "source_sha256": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+  "features": [
+    "hour",
+    "weekday",
+    "month",
+    "workingday",
+    "holiday",
+    "trend_days",
+    "lag24",
+    "lag168",
+    "yesterday_mean",
+    "previous7_mean",
+    "previous28_mean"
+  ],
+  "selected_model": "ridge",
+  "validation": [
+    {
+      "model": "ridge",
+      "n": 2208,
+      "mae": 60.800057716988796,
+      "rmse": 91.5900278669406,
+      "wape": 0.21085301074335464
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "n": 2208,
+      "mae": 68.38172664769337,
+      "rmse": 97.55882947258628,
+      "wape": 0.2371460403970374
+    }
+  ],
+  "test": {
+    "n": 2101,
+    "mae": 63.84179925075897,
+    "rmse": 96.5049485082543,
+    "wape": 0.2887227090611827
+  },
+  "baseline": {
+    "n": 2101,
+    "mae": 69.47358400761541,
+    "rmse": 114.77140328452509,
+    "wape": 0.3141922943631624
+  },
+  "relative_mae_reduction": 0.08106368538924258,
+  "paired_daily_mae_block_interval": {
+    "daily_mean_difference": -5.991042329019472,
+    "lower": -12.623482484099533,
+    "upper": -1.7263619683006743,
+    "block_days": 7,
+    "replicates": 2000
+  },
+  "coverage": [
+    {
+      "split": "train",
+      "grid_hours": 13128,
+      "observed_hours": 13003,
+      "eligible_hours": 12239,
+      "fraction_observed": 0.9412443282319465
+    },
+    {
+      "split": "validation",
+      "grid_hours": 2208,
+      "observed_hours": 2208,
+      "eligible_hours": 2208,
+      "fraction_observed": 1.0
+    },
+    {
+      "split": "test",
+      "grid_hours": 2208,
+      "observed_hours": 2168,
+      "eligible_hours": 2101,
+      "fraction_observed": 0.9690959409594095
+    }
+  ],
+  "seed": 42,
+  "python": "3.12.14",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.1"
+  }
+}

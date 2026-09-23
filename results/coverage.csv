@@ -1,0 +1,4 @@
+split,grid_hours,observed_hours,eligible_hours,fraction_observed
+train,13128,13003,12239,0.9412443282319465
+validation,2208,2208,2208,1.0
+test,2208,2168,2101,0.9690959409594095
